@@ -1,5 +1,7 @@
 # Frankfurter API – Exchange Rate Tests
 
+[![API tests](https://github.com/CrackingPots/frankfurter-api-tests/actions/workflows/api-tests.yml/badge.svg)](https://github.com/CrackingPots/frankfurter-api-tests/actions/workflows/api-tests.yml)
+
 API test suite for the public [Frankfurter](https://frankfurter.dev) exchange-rate API (v2).
 
 By default, Frankfurter v2 serves a **blend** of reference rates from ~30 central banks,
